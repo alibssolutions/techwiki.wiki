@@ -1,1 +1,1 @@
-# Welcome to the techwiki wiki!
+# Welcome to the techwiki!
